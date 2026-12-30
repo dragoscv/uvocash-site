@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="t">
+  <title id="t">uvocash wallet state: seed-create (generating keys)</title>
+  <style>
+    #core { animation: spin 2400ms linear infinite; transform-box: fill-box; transform-origin: center; }
+    #ring { stroke-dasharray: 0.7 0.3; animation: march 2400ms linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes march { to { stroke-dashoffset: -1; } }
+    @media (prefers-reduced-motion: reduce) { #core { animation: none; } #ring { animation: none; stroke-dasharray: none; } }
+  </style>
+  <path id="ring" fill="none" stroke="#006ed5" stroke-width="6" stroke-linecap="round" pathLength="1" d="M18.19 8.02 A17 17 0 1 0 29.81 8.02"/>
+  <rect id="core" x="19" y="19" width="10" height="10" rx="2" fill="#006ed5"/>
+</svg>

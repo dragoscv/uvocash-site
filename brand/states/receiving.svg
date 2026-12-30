@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="t">
+  <title id="t">uvocash wallet state: receiving</title>
+  <style>
+    #ring { animation: in 1200ms cubic-bezier(0.2,0,0,1) infinite; transform-box: fill-box; transform-origin: center; }
+    #core { animation: blink 1200ms cubic-bezier(0.2,0,0,1) infinite; }
+    #cue { animation: cue 1200ms cubic-bezier(0.2,0,0,1) infinite; }
+    @keyframes in { 0% { transform: scale(1); } 50% { transform: scale(0.94); } 100% { transform: scale(1); } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.7; } 100% { opacity: 1; } }
+    @keyframes cue { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { #ring, #core, #cue { animation: none; } }
+  </style>
+  <path id="ring" fill="none" stroke="#006ed5" stroke-width="6" stroke-linecap="round" d="M18.19 8.02 A17 17 0 1 0 29.81 8.02"/>
+  <rect id="core" x="19" y="19" width="10" height="10" rx="2" fill="#006ed5"/>
+  <path id="cue" d="M20 12 l4 4 l4 -4" fill="none" stroke="#006f83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

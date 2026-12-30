@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="t">
+  <title id="t">uvocash wallet state: disclosure-verified</title>
+  <path id="ring" fill="none" stroke="#006ed5" stroke-width="6" stroke-linecap="round" d="M18.19 8.02 A17 17 0 1 0 29.81 8.02"/>
+  <rect id="core" x="19" y="19" width="10" height="10" rx="2" fill="#006ed5" opacity="0.3"/>
+  <rect id="fill" x="19" y="19" width="10" height="10" rx="2" fill="#006f83"/>
+  <path id="check" d="M14 25 L21 32 L34 16" fill="none" stroke="#2d8949" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/>
+</svg>
